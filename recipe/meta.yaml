@@ -1,5 +1,5 @@
 {% set name = "datavzrd" %}
-{% set version = "2.80.1" %}
+{% set version = "2.80.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/datavzrd/datavzrd/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: da562d74a684a50179511d309b7372b0e47af01f88bc416c9b521a4ce7e400ba
+  sha256: b1c6e5e3ae39f6407387465b9ca704f499b62ce83466c7f0fbb10b63e027f1f1
 
 build:
   number: 0
